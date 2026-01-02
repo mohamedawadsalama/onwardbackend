@@ -6,7 +6,7 @@ from .models import *
 class CustomUserAdmin(admin.ModelAdmin):
     list_display = ('username', 'email', 'date_of_birth', 'phone', 'country', 'joined_at')
     list_filter = ('country', 'education_level', 'joined_at')
-    search_fields = ('username', 'email', 'phone', 'education_level')
+    search_fields = ('username', 'email', 'phone', 'education_level', 'career_fields')
     
 @admin.register(ProfileAnalysis)
 class ProfileAnalysisAdmin(admin.ModelAdmin):
