@@ -5,7 +5,7 @@ from .views import *
 
 
 urlpatterns = [
-    path('', views.index, name='index'),
+    path('', views.index, name='indx'),
     
     
     
