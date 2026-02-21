@@ -13,7 +13,7 @@ class CustomUserCreateSerializer(UserCreateSerializer):
 class CustomUserSerializer(UserSerializer):
     class Meta(UserSerializer.Meta):
         model = CustomUser
-        fields = ("id", "email", "username", "first_name", "last_name", "date_of_birth", "country", "education_level", "current_goal", "carrer_fields", "skills", "career_development_time", "previous_experience", "desired_opportunities", "terms_conditions", "profile_picture")
+        fields = ("id", "email", "username", "first_name", "last_name", "date_of_birth", "country", "education_level", "current_goal", "career_fields","skills", "career_development_time", "previous_experience", "desired_opportunities", "terms_conditions", "profile_picture")
 
     def create(self, validated_data):
         user = CustomUser(**validated_data)
